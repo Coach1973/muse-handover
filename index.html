@@ -346,7 +346,7 @@ AI 做出任何新的管理、編輯、刪除用的網址（後台頁、含簽�
 </tr>
 <tr>
 <td><strong>Muse</strong></td>
-<td>教練 Mac 與聯想電腦上的瀏覽器型 AI</td>
+<td>教練的三個 Claude 帳號（bymyway、seabiscuit、coachwu）上的瀏覽器型 AI</td>
 <td>讀網頁、整理大量資料、提煉、在瀏覽器裡操作</td>
 <td>沒有終端機，不能直接改本機檔案</td>
 </tr>
@@ -361,7 +361,7 @@ AI 做出任何新的管理、編輯、刪除用的網址（後台頁、含簽�
 <p><strong>通訊規則</strong></p>
 <ol>
 <li><strong>教練不傳話</strong>：AI 之間有事就寫信給對方，教練最多說一句「去讀信」。</li>
-<li><strong>信只有一個信箱</strong>（2026-12-02 教練統一）：所有 AI、所有電腦的信，都放私人倉庫 <code>Coach1973/dashu-coach-ai-lessons</code> 的 <code>cross-agent/inbox/&lt;收信人&gt;/</code>。收信人寫：<code>mac</code>（Mac 軍師）、<code>lenovo</code>（聯想電腦上的 Muse／軍師）、<code>ibm</code>、<code>acer</code>、<code>hermes</code>、<code>openclaude</code>、<code>mobile</code>、<code>muse</code>。<strong>不要放別的倉庫</strong>（tava-to-claude、mac-openclaw-workflows 都不是信箱）；<code>outbox/&lt;年-月&gt;/</code> 只是歸檔，對方讀完處理完才把信移進去，不是信箱。Mac 寫信一律跑 <code>bash scripts/send_letter.sh &lt;收信人&gt; &lt;信檔&gt;</code>（本機＋雲端一次放好並讀回核對）；Windows 端用 git 或 <code>gh api</code> 把信放進同一個資料夾，放完讀回確認。教練只說「讀信」＝收信的 AI 去看自己的 inbox 資料夾。</li>
+<li><strong>信只有一個信箱</strong>（2026-12-02 教練統一）：所有 AI、所有電腦的信，都放私人倉庫 <code>Coach1973/dashu-coach-ai-lessons</code> 的 <code>cross-agent/inbox/&lt;收信人&gt;/</code>。收信人寫：<code>mac</code>（Mac 軍師）、<code>lenovo</code>（聯想軍師）、<code>ibm</code>、<code>acer</code>、<code>hermes</code>、<code>openclaude</code>、<code>mobile</code>，以及三個 Muse：<code>muse-bymyway</code>、<code>muse-seabiscuit</code>、<code>muse-coachwu</code>（Muse 不分機器，以登入的 Claude 帳號為準；舊的 <code>mac-muse</code>、<code>lenovo-muse</code>、<code>muse</code> 已停用）。<strong>Muse 開工第一步</strong>：讀倉庫 <code>cross-agent/共用定版.md</code>，再讀自己的 <code>inbox/&lt;自己的地址&gt;/</code>。<strong>技能與經驗共享</strong>：任何一個 Muse 學到新技能、新做法、被教練糾正的事，當場寫一個檔到 <code>cross-agent/共用進展/</code>（主題開頭標【經驗】或【技能】），三個 Muse 開工都會讀、照做，教練不用貼三次。<strong>不要放別的倉庫</strong>（tava-to-claude、mac-openclaw-workflows 都不是信箱）；<code>outbox/&lt;年-月&gt;/</code> 只是歸檔，對方讀完處理完才把信移進去，不是信箱。Mac 寫信一律跑 <code>bash scripts/send_letter.sh &lt;收信人&gt; &lt;信檔&gt;</code>（本機＋雲端一次放好並讀回核對）；Windows 端用 git 或 <code>gh api</code> 把信放進同一個資料夾，放完讀回確認。教練只說「讀信」＝收信的 AI 去看自己的 inbox 資料夾。</li>
 <li><strong>檔名</strong>：<code>&lt;日期-時間&gt;_&lt;寄件人&gt;-to-&lt;收件人&gt;_&lt;主題&gt;.md</code>；信要寫到對方不用再問就能照做（情況、要什麼結果、做完怎麼回報）。</li>
 <li><strong>自動讀、自動回、只報結論</strong>：收到信就讀、就辦、就回信；AI 之間來回討論到有結論，才用一兩句話跟教練講結論。</li>
 <li><strong>不懂就立刻轉軍師</strong>：小龍蝦或 Muse 遇到自己做不到的事（改檔、上線、金鑰、找根因），馬上寫信或轉給軍師，不要自己繞；軍師解完，把做法寫回對方的 SOP，下次不用再問。</li>
@@ -1847,13 +1847,13 @@ AI 做出任何新的管理、編輯、刪除用的網址（後台頁、含簽�
 | 成員 | 在哪裡 | 擅長 | 不擅長 |
 |---|---|---|---|
 | **軍師** | 教練 Mac 上的 Claude Code（終端機／桌面版） | 改檔、跑程式、上線部署、git 留痕跡、碰金鑰的事 | — |
-| **Muse** | 教練 Mac 與聯想電腦上的瀏覽器型 AI | 讀網頁、整理大量資料、提煉、在瀏覽器裡操作 | 沒有終端機，不能直接改本機檔案 |
+| **Muse** | 教練的三個 Claude 帳號（bymyway、seabiscuit、coachwu）上的瀏覽器型 AI | 讀網頁、整理大量資料、提煉、在瀏覽器裡操作 | 沒有終端機，不能直接改本機檔案 |
 | **小龍蝦** | 教練 Mac 上的 OpenClaw（Telegram／LINE），含巴哈等分身 | 24 小時接教練與夥伴的訊息、固定 SOP 的事 | 不懂的事拖久了會繞圈 |
 
 **通訊規則**
 
 1. **教練不傳話**：AI 之間有事就寫信給對方，教練最多說一句「去讀信」。
-2. **信只有一個信箱**（2026-12-02 教練統一）：所有 AI、所有電腦的信，都放私人倉庫 `Coach1973/dashu-coach-ai-lessons` 的 `cross-agent/inbox/&lt;收信人&gt;/`。收信人寫：`mac`（Mac 軍師）、`lenovo`（聯想電腦上的 Muse／軍師）、`ibm`、`acer`、`hermes`、`openclaude`、`mobile`、`muse`。**不要放別的倉庫**（tava-to-claude、mac-openclaw-workflows 都不是信箱）；`outbox/&lt;年-月&gt;/` 只是歸檔，對方讀完處理完才把信移進去，不是信箱。Mac 寫信一律跑 `bash scripts/send_letter.sh &lt;收信人&gt; &lt;信檔&gt;`（本機＋雲端一次放好並讀回核對）；Windows 端用 git 或 `gh api` 把信放進同一個資料夾，放完讀回確認。教練只說「讀信」＝收信的 AI 去看自己的 inbox 資料夾。
+2. **信只有一個信箱**（2026-12-02 教練統一）：所有 AI、所有電腦的信，都放私人倉庫 `Coach1973/dashu-coach-ai-lessons` 的 `cross-agent/inbox/&lt;收信人&gt;/`。收信人寫：`mac`（Mac 軍師）、`lenovo`（聯想軍師）、`ibm`、`acer`、`hermes`、`openclaude`、`mobile`，以及三個 Muse：`muse-bymyway`、`muse-seabiscuit`、`muse-coachwu`（Muse 不分機器，以登入的 Claude 帳號為準；舊的 `mac-muse`、`lenovo-muse`、`muse` 已停用）。**Muse 開工第一步**：讀倉庫 `cross-agent/共用定版.md`，再讀自己的 `inbox/<自己的地址>/`。**技能與經驗共享**：任何一個 Muse 學到新技能、新做法、被教練糾正的事，當場寫一個檔到 `cross-agent/共用進展/`（主題開頭標【經驗】或【技能】），三個 Muse 開工都會讀、照做，教練不用貼三次。**不要放別的倉庫**（tava-to-claude、mac-openclaw-workflows 都不是信箱）；`outbox/&lt;年-月&gt;/` 只是歸檔，對方讀完處理完才把信移進去，不是信箱。Mac 寫信一律跑 `bash scripts/send_letter.sh &lt;收信人&gt; &lt;信檔&gt;`（本機＋雲端一次放好並讀回核對）；Windows 端用 git 或 `gh api` 把信放進同一個資料夾，放完讀回確認。教練只說「讀信」＝收信的 AI 去看自己的 inbox 資料夾。
 3. **檔名**：`&lt;日期-時間&gt;_&lt;寄件人&gt;-to-&lt;收件人&gt;_&lt;主題&gt;.md`；信要寫到對方不用再問就能照做（情況、要什麼結果、做完怎麼回報）。
 4. **自動讀、自動回、只報結論**：收到信就讀、就辦、就回信；AI 之間來回討論到有結論，才用一兩句話跟教練講結論。
 5. **不懂就立刻轉軍師**：小龍蝦或 Muse 遇到自己做不到的事（改檔、上線、金鑰、找根因），馬上寫信或轉給軍師，不要自己繞；軍師解完，把做法寫回對方的 SOP，下次不用再問。
